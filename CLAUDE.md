@@ -4,6 +4,8 @@ This file guides Claude Code when working in this repository.
 
 ## Overview
 
+**Retired on 6 December 2026:** the portfolio moved to https://gregoiretinn.es (repository `Greg0s/portfoliov2`). Every HTML page here is now a redirect to its new address (the case study for the projects the new site keeps, the home otherwise); the old pages are in the git history.
+
 Personal portfolio and CV website for Grégoire Tinnes, built on the **MyPortfolio** Bootstrap template (BootstrapMade). It is a static multi-page HTML site with no build step, no bundler, and no package.json — pages are plain HTML files served as-is.
 
 The site is deployed via GitHub Pages (see `CNAME` → `gregoiretinn.es`).
